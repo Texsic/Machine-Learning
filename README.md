@@ -11,7 +11,7 @@ Machine learning projects Mohammad Abu Shariha built in the Nittany AI Student S
 | [RAG Chatbot](Project3/) | Answers questions over a 21-page IT handbook with a custom vector database, MiniLM embeddings and FLAN-T5 | Working chatbot |
 | [LLM Fine-Tuning](Project4/) | Fine-tunes DistilBERT for Amazon review sentiment | Test accuracy 0.9187, F1 0.9091 |
 | [Embedding Fine-Tuning](Project4Challenge/) | Fine-tunes BGE-base on financial Q&A with Matryoshka loss (768 to 64 dimensions) | NDCG@10 at 768 dims: 0.7443 to 0.8066 |
-| [Labs](labs/) | Word embeddings lab | |
+| [Labs](labs/) | Word embeddings (Keras) and a Fashion-MNIST classifier (PyTorch) | |
 
 **Tools:** Python, NumPy, pandas, scikit-learn, TensorFlow/Keras, PyTorch, Hugging Face Transformers, sentence-transformers, Google Colab (T4 GPU).
 

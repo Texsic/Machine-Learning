@@ -5,6 +5,7 @@ Shorter in-session labs from the bootcamp, kept here when they include Mohammad'
 | Lab | What it is |
 |---|---|
 | [`word_embeddings_lab.ipynb`](word_embeddings_lab.ipynb) | Trains 2-dimensional word embeddings with a tiny Keras network |
+| [`fashion_mnist_pytorch.ipynb`](fashion_mnist_pytorch.ipynb) | Trains a small PyTorch classifier on Fashion-MNIST with a hand-written train and test loop |
 
 ## Word embeddings lab
 
