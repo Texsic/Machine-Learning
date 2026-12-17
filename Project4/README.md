@@ -1,6 +1,6 @@
 # Project 4: Fine-Tuning DistilBERT for Review Sentiment
 
-Mohammad fine-tuned the pre-trained `distilbert-base-uncased` model to classify Amazon product reviews as positive or negative, using the Hugging Face `Trainer`.
+I fine-tuned the pre-trained `distilbert-base-uncased` model to classify Amazon product reviews as positive or negative, using the Hugging Face `Trainer`.
 
 Notebook: [`distilbert_sentiment_finetuning.ipynb`](distilbert_sentiment_finetuning.ipynb)
 

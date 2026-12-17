@@ -1,6 +1,6 @@
 # Project 1 Challenge: Fraud Detection on 6.36 Million Transactions
 
-Mohammad built a decision tree classifier that flags fraudulent bank transactions in a very imbalanced dataset. The bootcamp framed it as a story ("The Heist of Zach Walnock's Bank Account") and asked for a white-box model that a non-expert could trust.
+I built a decision tree classifier that flags fraudulent bank transactions in a very imbalanced dataset. The bootcamp framed it as a story ("The Heist of Zach Walnock's Bank Account") and asked for a white-box model that a non-expert could trust.
 
 Notebook: [`fraud_detection.ipynb`](fraud_detection.ipynb)
 

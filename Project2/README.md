@@ -1,6 +1,6 @@
 # Project 2: MNIST Digit Classifier with TensorFlow/Keras
 
-Mohammad built and trained a fully connected neural network in Keras that recognizes handwritten digits from the MNIST dataset.
+I built and trained a fully connected neural network in Keras that recognizes handwritten digits from the MNIST dataset.
 
 Notebook: [`mnist_neural_network.ipynb`](mnist_neural_network.ipynb)
 

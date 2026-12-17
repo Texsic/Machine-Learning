@@ -1,6 +1,6 @@
 # Project 2 Challenge: Neural Network from Scratch in NumPy
 
-Mohammad implemented a two-layer neural network for MNIST using only NumPy: no TensorFlow, Keras or PyTorch. He wrote the forward pass, the loss, backpropagation and mini-batch gradient descent himself.
+I implemented a two-layer neural network for MNIST using only NumPy: no TensorFlow, Keras or PyTorch. I wrote the forward pass, the loss, backpropagation and mini-batch gradient descent myself.
 
 Notebook: [`neural_network_from_scratch.ipynb`](neural_network_from_scratch.ipynb)
 
@@ -15,7 +15,7 @@ Notebook: [`neural_network_from_scratch.ipynb`](neural_network_from_scratch.ipyn
 Input (784) -> Hidden (128, ReLU) -> Output (10, softmax)
 ```
 
-## What he implemented
+## What I implemented
 
 | Component | Implementation |
 |---|---|

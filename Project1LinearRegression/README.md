@@ -1,6 +1,6 @@
 # Project 1: Linear Regression for Student Performance
 
-Mohammad built a multiple linear regression model that predicts a student's Performance Index from study habits and prior scores. This is the first project of the NAISS Machine Learning Bootcamp (Fall 2025).
+I built a multiple linear regression model that predicts a student's Performance Index from study habits and prior scores. This is the first project of the NAISS Machine Learning Bootcamp (Fall 2025).
 
 Notebook: [`linear_regression.ipynb`](linear_regression.ipynb)
 

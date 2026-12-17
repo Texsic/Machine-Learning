@@ -1,6 +1,6 @@
 # Project 4 Challenge: Fine-Tuning an Embedding Model for Retrieval (Matryoshka)
 
-Mohammad fine-tuned the `BAAI/bge-base-en-v1.5` embedding model on financial question and context pairs to improve retrieval for RAG. He used Matryoshka Representation Learning so the same model works at several embedding sizes (768 down to 64 dimensions), and measured the gain against the pre-trained baseline.
+I fine-tuned the `BAAI/bge-base-en-v1.5` embedding model on financial question and context pairs to improve retrieval for RAG. I used Matryoshka Representation Learning so the same model works at several embedding sizes (768 down to 64 dimensions), and measured the gain against the pre-trained baseline.
 
 Notebook: [`embedding_finetuning.ipynb`](embedding_finetuning.ipynb)
 

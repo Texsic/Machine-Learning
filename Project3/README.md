@@ -1,6 +1,6 @@
 # Project 3: RAG Chatbot over a Company IT Handbook
 
-Mohammad built a retrieval-augmented generation (RAG) chatbot that answers questions about a PDF. He wrote a small in-memory vector database, a PDF chunking pipeline and the question-answering function that feeds retrieved text to a language model.
+I built a retrieval-augmented generation (RAG) chatbot that answers questions about a PDF. I wrote a small in-memory vector database, a PDF chunking pipeline and the question-answering function that feeds retrieved text to a language model.
 
 Notebook: [`rag_chatbot.ipynb`](rag_chatbot.ipynb)
 
